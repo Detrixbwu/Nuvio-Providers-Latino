@@ -474,7 +474,7 @@ function resolve4(embedUrl) {
   });
 }
 var TMDB_API_KEY = "439c478a771f35c05022f9feabcca01c";
-var HOST = "https://www.cinecalidad.vg";
+var HOST = "https://www.cinecalidad.am";
 var UA6 = "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36";
 var HEADERS = {
   "User-Agent": UA6,
@@ -482,7 +482,7 @@ var HEADERS = {
   "Accept-Language": "es-MX,es;q=0.9",
   "Connection": "keep-alive",
   "Upgrade-Insecure-Requests": "1",
-  "Referer": "https://www.cinecalidad.vg/"
+  "Referer": "https://www.cinecalidad.am/"
 };
 var RESOLVERS = {
   "goodstream.one": resolve,
